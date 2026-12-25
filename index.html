@@ -1,180 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Kyle James DeProw</title>
-		<meta name="description" content="Kyle James DeProw, engineer working on machine learning and robotics. Companies, engineering experience, and projects." />
-		<meta name="color-scheme" content="light dark" />
-		<link rel="stylesheet" href="assets/css/portfolio.css" />
-	</head>
-	<body>
-		<a class="skip-link" href="#main">Skip to main content</a>
-
-		<header class="site-header">
-			<div class="wrap site-header-inner">
-				<h1 class="site-name">Kyle James DeProw</h1>
-				<nav aria-label="Site">
-					<ul class="site-nav">
-						<li><a href="#companies">Companies</a></li>
-						<li><a href="#experience">Experience</a></li>
-						<li><a href="#projects">Projects</a></li>
-						<li><a href="https://github.com/kyle-deprow">GitHub</a></li>
-						<li><a href="mailto:jamesdeprow@gmail.com">Email</a></li>
-					</ul>
-				</nav>
-			</div>
-		</header>
-
-		<main id="main" tabindex="-1">
-			<section class="band band-intro" id="intro" aria-label="Introduction">
-				<div class="wrap intro">
-					<div class="portrait">
-						<img src="images/profile.jpg" alt="Kyle James DeProw in an airplane cockpit" width="3000" height="4000" />
-					</div>
-					<p>Hi, I’m Kyle James DeProw, a two-time founding engineer with deep roots in machine learning, robotics, and autonomy. My path runs from mechanical engineering and robotics research at Saint Louis University to applied ML and autonomous aircraft at Boeing. These days I’m CTO at SpineSense and VP of Engineering at AcreAtlas, building software for spinal health and precision agriculture.</p>
-				</div>
-			</section>
-
-			<section class="band band-paper" id="companies" aria-labelledby="companies-title">
-				<div class="wrap">
-					<h2 id="companies-title">Companies</h2>
-					<ul class="companies">
-						<li><a class="lead" href="https://spinesense.ai/">SpineSense</a>: tools to help people organize their spine symptoms and medical records, understand them, and prepare for specialist visits.</li>
-						<li><a class="lead" href="https://acreatlas.eu/">AcreAtlas</a>: drone imagery processing, weed detection, and spot-spray maps for farmers and researchers.</li>
-					</ul>
-				</div>
-			</section>
-
-			<section class="band band-tint" id="experience" aria-labelledby="experience-title">
-				<div class="wrap">
-					<h2 id="experience-title">Experience</h2>
-
-					<article class="role" aria-labelledby="acre-role">
-						<header class="role-heading">
-							<h3 id="acre-role">AcreAtlas · VP of Engineering &amp; Founding Engineer</h3>
-							<p class="role-dates">Building since <time datetime="2025-11">Nov 2025</time> · Current</p>
-						</header>
-						<div class="role-body">
-							<p>I lead engineering for precision-agriculture software that turns drone imagery into weed detections and spray maps for farmers and researchers.</p>
-							<ul class="role-details">
-								<li>Built geospatial image-processing pipelines and adapted NodeODM to stream data to GPUs.</li>
-								<li>Developed plant-anomaly experiments for potato virus Y using frozen DINOv2 features and PatchCore-style scoring.</li>
-							</ul>
-						</div>
-					</article>
-
-					<article class="role" aria-labelledby="spine-role">
-						<header class="role-heading">
-							<h3 id="spine-role">SpineSense · CTO &amp; Founding Engineer</h3>
-							<p class="role-dates">Building since <time datetime="2025-06">Jun 2025</time> · Current</p>
-						</header>
-						<div class="role-body">
-							<p>I lead engineering across spinal-health assessment, clinical workflows, and imaging, including developing and maintaining the ML components.</p>
-							<ul class="role-details">
-								<li>Built adaptive assessment workflows with deterministic red-flag and urgency screening.</li>
-								<li>Developed MRI segmentation with nnU-Net v2 and geometry workflows for spinal measurements and modeling.</li>
-							</ul>
-						</div>
-					</article>
-
-					<article class="role" aria-labelledby="boeing-ml-role">
-						<header class="role-heading">
-							<h3 id="boeing-ml-role">Boeing · Senior Machine Learning Engineer</h3>
-							<p class="role-dates"><time datetime="2021-12">Dec 2021</time>–<time datetime="2025-06">Jun 2025</time></p>
-						</header>
-						<div class="role-body">
-							<p>I worked on applied ML for operational monitoring and defensive cyber workflows, taking Behavioral Analysis from a research prototype to a deployed cloud service.</p>
-							<ul class="role-details">
-								<li>Designed, trained, and maintained Bayesian deep-learning models in PyTorch for visual, operational, and navigational telemetry.</li>
-								<li>Built telemetry and investigation workflows using Databricks, PySpark, Azure, and Elasticsearch, with MLflow for model deployment and maintenance.</li>
-								<li>Developed LLM-agent evaluation infrastructure with repeatable tasks, scoring, and trajectory telemetry.</li>
-							</ul>
-						</div>
-					</article>
-
-					<article class="role" aria-labelledby="boeing-autonomy-role">
-						<header class="role-heading">
-							<h3 id="boeing-autonomy-role">Boeing · Autonomy Engineer</h3>
-							<p class="role-dates"><time datetime="2019-02">Feb 2019</time>–<time datetime="2021-12">Dec 2021</time></p>
-						</header>
-						<div class="role-body">
-							<p>I worked on perception and mission planning for autonomous aircraft, developing in simulation and validating the systems in real-world tests.</p>
-							<ul class="role-details">
-								<li>Integrated fused sensor inputs with AI models for aircraft perception and visual tracking.</li>
-								<li>Planned search-and-rescue coverage and tanker rendezvous around flight-time, coverage, and fuel constraints.</li>
-							</ul>
-						</div>
-					</article>
-
-					<article class="role" aria-labelledby="slu-role">
-						<header class="role-heading">
-							<h3 id="slu-role">Saint Louis University · Robotics and AI Researcher</h3>
-							<p class="role-dates"><time datetime="2017-01">Jan 2017</time>–<time datetime="2019-02">Feb 2019</time></p>
-						</header>
-						<div class="role-body">
-							<p>In the CHROME lab, I researched tactile learning and worked on telepresence manipulators and medical devices.</p>
-							<ul class="role-details">
-								<li>Compared LSTMs, neural networks, random forests, and SVMs for recognizing objects from a robotic arm’s tactile and kinematic data.</li>
-							</ul>
-						</div>
-					</article>
-
-					<article class="role" aria-labelledby="controls-role">
-						<header class="role-heading">
-							<h3 id="controls-role">Dynamic Controls · Control and Automation Engineer</h3>
-							<p class="role-dates"><time datetime="2015-12">Dec 2015</time>–<time datetime="2017-09">Sep 2017</time></p>
-						</header>
-					</article>
-				</div>
-			</section>
-
-			<section class="band band-paper" id="projects" aria-labelledby="projects-title">
-				<div class="wrap">
-					<h2 id="projects-title">Projects</h2>
-					<ul class="projects">
-						<li><a class="lead" href="https://spinesense.ai/">SpineSense</a>: a spinal-health platform spanning adaptive assessments, provider workflows, and MRI segmentation. The engineering combines Python/FastAPI services with deterministic screening rules, model routing, and nnU-Net v2 segmentation followed by geometry-based spinal measurements.</li>
-						<li><a class="lead" href="https://acreatlas.eu/">AcreAtlas</a>: a drone-imagery pipeline for agriculture, from stitching aerial photos to weed detections and geospatial spot-spray maps. I built a GPU-streaming fork of NodeODM and developed potato virus Y plant-anomaly experiments using frozen DINOv2 features and PatchCore-style scoring.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/forever_tradecraft">Forever Tradecraft</a>: my guilty pleasure—returning to World of Warcraft, a game I hadn’t touched since I was 14, with all the data science skills I’ve picked up in my career… just to make gold. A Lua addon and Python companion turn auction-house scans into a TimescaleDB price history and in-game shopping lists.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/palancar">Palancar</a>: a real-time translation prototype for Even G2 smart glasses. The glasses stream speech to an authenticated Azure relay, which detects the language and sends back English translations with suggested replies. Spanish and Turkish come first.</li>
-						<li><strong class="lead">QuantiPy</strong>: a financial-market research project that collects price data, news, and Reddit discussions, analyzes sentiment around stock tickers, and stores the results for historical analysis. Python services handle collection and analysis as background jobs.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/g2_openclaw">G2 OpenClaw</a>: connects Even G2 glasses to the upstream OpenClaw assistant. A Python WebSocket gateway transcribes speech with faster-whisper, and a TypeScript client talks to the glasses over BLE and streams responses back to their display.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/cafa-6-protein">CAFA 6 protein function</a>: data loaders, the competition metric, and submission validation for predicting Gene Ontology terms from amino-acid sequences. It’s scaffolding for experiments, not a results write-up.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/transformer_test">RNN, LSTM, and Transformer from scratch</a>: forward and backward passes written by hand in PyTorch without autograd, trained on Jules Verne and Shakespeare. Based on <a href="https://github.com/eduardoleao052/Transformer-from-scratch">eduardoleao052’s Transformer-from-scratch</a>.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/hue">HUE haptic tablet</a>: a 14-inch tablet that combined ultrasonic and electrostatic surface haptics to render textures under a fingertip, built with a Raspberry Pi, an Arduino, and ROS. It was demoed at the 2018 IEEE Haptics Symposium.</li>
-						<li><a class="lead" href="https://github.com/kyle-deprow/gnc_lin_trim_control">F-16 trim, linearization, and control</a>: trims a nonlinear F-16 flight model at points in the envelope, linearizes around them, and solves for controller parameters, in Python.</li>
-					</ul>
-					<p class="more">More code on <a href="https://github.com/kyle-deprow?tab=repositories">GitHub</a>.</p>
-				</div>
-			</section>
-
-			<section class="band band-deep" id="about" aria-labelledby="about-title">
-				<div class="wrap narrow">
-					<h2 id="about-title">About</h2>
-					<p>Mechanical engineer here who got lost somewhere along the way and ended up in AI and robotics. I got hooked on teaching machines to make sense of the world around them, and I still love applying ML to physical problems. Give me noisy sensor data, a robot, and a reason to connect perception with control, and I’m pretty happy.</p>
-					<p>I studied mechanical engineering at <strong>Southern Illinois University Edwardsville</strong>, then did an M.S. in Engineering with a focus on AI at <strong>Saint Louis University</strong>.</p>
-					<p>Away from the keyboard, I love hiking, scuba diving, skiing, and a good Brandon Sanderson book. Great food is usually a good reason for a detour.</p>
-				</div>
-			</section>
-
-			<section class="band band-stone" id="papers" aria-labelledby="papers-title">
-				<div class="wrap">
-					<h2 id="papers-title">Papers</h2>
-					<ul class="papers">
-						<li><a href="https://ieeexplore.ieee.org/abstract/document/8593533">Design of a Lightweight, Ergonomic Manipulator for Enabling Expressive Gesturing in Telepresence Robots</a>. IEEE.</li>
-						<li><a href="https://asmedigitalcollection.asme.org/BIOMED/proceedings/DMD2019/41037/V001T06A014/954542">A Curved Port Delivery System for Laser Interstitial Thermal Therapy of Brain Tumors</a>. ASME Design of Medical Devices Conference, 2019.</li>
-						<li><a href="https://asmedigitalcollection.asme.org/ICNMM/proceedings-abstract/ICNMM2014/V001T06A004/244163">Motion and Deformation of a Water Droplet Under the Influence of an Electric Field</a>. ASME ICNMM, 2014.</li>
-						<li>Patent disclosure: <em>Systems and Methods for Guiding Surgical Tools</em>. PCT/US20/27625.</li>
-					</ul>
-				</div>
-			</section>
-		</main>
-
-		<footer class="site-footer">
-			<div class="wrap">
-				<p><a href="mailto:jamesdeprow@gmail.com">jamesdeprow@gmail.com</a> · <a href="https://github.com/kyle-deprow">github.com/kyle-deprow</a></p>
-				<p>Earlier versions of this site used <a href="https://html5up.net/spectral">Spectral by HTML5 UP</a>. Its files remain in this repository under the <a href="LICENSE.txt">CC BY 3.0 license</a>.</p>
-			</div>
-		</footer>
-	</body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>For Keira • June 2027</title>
+<link rel="stylesheet" href="japan/trip.css">
+</head>
+<body>
+<header id="top">
+<div class="clock">
+<p id="date">June 3 – 14, 2027</p>
+<div role="timer" aria-label="Time until the proposed June 3 departure at 7:40 a.m. Central time">
+<div><b>000</b>Days</div>
+<div><b>00</b>Hours</div>
+<div><b>00</b>Minutes</div>
+<div><b>00</b>Seconds</div>
+</div>
+</div>
+<a class="down" href="#trip" aria-label="Scroll to our trip">↓</a>
+</header>
+<main id="trip">
+<h1>Bubby and Sissy <em>Japan-extravaganza</em></h1>
+<section id="route">
+<div class="preview">
+<img id="scene" alt="">
+<div><small id="when"></small><h2 id="where"></h2><p id="travel"></p><a id="jump">View day ↓</a></div></div>
+<div class="map">
+<svg viewBox="0 0 800 650" role="img" aria-label="From Tokyo to Naha, then Osaka with trips to Kyoto, Hiroshima and Miyajima, returning via Tokyo Haneda">
+<path d="M692 118 Q610 518 160 602 Q530 465 506 167" stroke-dasharray="8 8"/>
+<path d="M160 602L144 602 M519 153L506 167L371 184L365 193"/>
+<path id="leg"/>
+<circle id="pin" r="17" fill="#fc5037" stroke="white" stroke-width="5"/>
+<text x="240" y="83">J A P A N</text>
+</svg></div>
+<div class="timeline">
+<button id="play" aria-label="Pause timeline">Ⅱ</button>
+<div id="dates" aria-label="June 2027"></div>
+</div>
+</section>
+<nav><a href="#route">↑ Map</a><a href="#day2">Tokyo</a><a href="#day5">Okinawa</a><a href="#day7">Osaka</a><a href="#day8">Kyoto</a><a href="#day10">Hiroshima</a><a href="#day11">Miyajima</a></nav>
+<section id="days" aria-label="Daily itinerary"></section>
+</main>
+<footer>Love, Bubby <a href="#top">Back to the countdown ↑</a></footer>
+<script src="japan/trip.js"></script>
+</body></html>
